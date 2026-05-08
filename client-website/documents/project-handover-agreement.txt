@@ -1,0 +1,37 @@
+Marine Security Services Limited Website — Project Handover Agreement
+
+1. Project Name
+Marine Security Services Limited Website
+
+2. Developer
+[Your Name or Team Name Here]
+
+3. Client
+Marine Security Services Limited
+
+4. What Was Delivered
+- Company website (multi-page, mobile responsive)
+- Contact integration (WhatsApp, phone)
+- Service pages (detailed)
+- License display and compliance info
+- AI assistant for FAQs and lead capture
+
+5. Ownership Terms
+Ownership of the website design and all delivered files transfers to the client after full payment completion.
+
+6. Modification Clause
+Future updates, major modifications, or new features may require additional payment unless agreed otherwise in writing.
+
+7. Hosting/Domain Responsibility
+The client is responsible for all hosting and domain costs, as well as server management, unless otherwise agreed in writing.
+
+8. Support
+30 days of minor support (bug fixes, small adjustments) are included after delivery. Major changes or new features are not included.
+
+Signed:
+Developer: ______________________   Date: __________
+Client:    ______________________   Date: __________
+
+---
+
+This document is for project handover and professional record-keeping. Please keep a copy for your records.
